@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ControlViajesTaxi.Web", "ControlViajesTaxi.Web.csproj", "{73988708-F3A4-4571-2BE7-C2160F338E18}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ControlViajesTaxi.Domain", "..\ControlViajesTaxi.Domain\ControlViajesTaxi.Domain.csproj", "{27D92B69-7452-1C54-1DD1-04CEE076221D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{73988708-F3A4-4571-2BE7-C2160F338E18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73988708-F3A4-4571-2BE7-C2160F338E18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73988708-F3A4-4571-2BE7-C2160F338E18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73988708-F3A4-4571-2BE7-C2160F338E18}.Release|Any CPU.Build.0 = Release|Any CPU
+		{27D92B69-7452-1C54-1DD1-04CEE076221D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27D92B69-7452-1C54-1DD1-04CEE076221D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27D92B69-7452-1C54-1DD1-04CEE076221D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27D92B69-7452-1C54-1DD1-04CEE076221D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6139B59E-D4BC-4053-8664-6D21622DBDCB}
+	EndGlobalSection
+EndGlobal

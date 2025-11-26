@@ -1,0 +1,24 @@
+﻿
+:root {
+    --bs-primary: #dc3545; 
+    --bs-primary-rgb: 220, 53, 69;
+}
+
+¿
+.page-container {
+    background-color: #ffffff;
+    border-radius: 1rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05);
+    padding: 2rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+
+.btn-lg-custom {
+    padding: .8rem 1.5rem;
+    font-size: 1.1rem;
+    border-radius: .5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease-in-out;
+}

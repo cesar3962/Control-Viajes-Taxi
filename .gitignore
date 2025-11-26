@@ -1,0 +1,8 @@
+﻿# Carpetas Binarias y Temporales
+[Bb]in/
+[Oo]bj/
+
+# Archivos de Visual Studio
+.vs/
+*.user
+*.suo

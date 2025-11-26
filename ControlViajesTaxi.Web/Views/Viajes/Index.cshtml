@@ -1,0 +1,68 @@
+@model IEnumerable<ControlViajesTaxi.Domain.Viaje>
+@{
+    ViewData["Title"] = "Gestión de Viajes";
+
+    
+    Layout = "_Layout";
+}
+
+<div class="container page-container">
+   
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="text-primary fw-bold">Viajes</h2>
+        <div>
+            
+            <a class="btn btn-primary btn-lg-custom me-2" href="/Viajes/CreateLocal">
+                <i class="bi bi-geo-alt"></i> Crear Local
+            </a>
+            <a class="btn btn-outline-primary btn-lg-custom" href="/Viajes/CreateFuera">
+                <i class="bi bi-car-fill"></i> Crear Fuera de Ciudad
+            </a>
+        </div>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-striped table-hover align-middle">
+            <thead class="bg-primary text-white">
+                <tr>
+                    <th>ID</th>
+                    <th>Chofer</th>
+                    <th>Fecha / Hora</th>
+                    <th>Tipo</th>
+                    <th>Distancia (km)</th>
+                    <th>Importe</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var v in Model)
+                {
+                    <tr>
+                        <td>@v.Id</td>
+                        <td>@v.Chofer?.Nombres</td>
+                        <td>@v.Fecha.ToString("yyyy-MM-dd") @v.HoraSalida.ToString("hh\\:mm")</td>
+                        <td>
+                            <span class="badge @(v.Tipo == ControlViajesTaxi.Domain.TipoViaje.Local ? "bg-success" : "bg-danger")">
+                                @v.Tipo
+                            </span>
+                        </td>
+                        <td>@v.DistanciaKm</td>
+                        <td class="fw-bold text-primary">S/ @v.ImporteCalculado.ToString("N2")</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info text-center" role="alert">
+            No se han encontrado viajes registrados. ¡Crea el primero!
+        </div>
+    }
+</div>
+
+@section Scripts {
+    @* La referencia a Bootstrap Icons es CSS, no un script. Se puede mover al _Layout.cshtml *@
+    @* Dejamos esto vacío ya que los scripts se cargan desde el _Layout *@
+}
